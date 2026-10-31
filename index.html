@@ -971,6 +971,10 @@ const link = href => new URL(href, API).href;
 const MEETINGS = [
   {id: 'cm19', label: 'CM19', courseId: 10808, season: 3, weather: 1, ground: 1},
   {id: 'cm20', label: 'CM20', courseId: 10506, season: 4, weather: 2, ground: 2},
+  {id: 'cm21', label: 'CM21', courseId: 10701, season: 4, weather: 1, ground: 1},
+  {id: 'cm22', label: 'CM22', courseId: 10611, season: 4, weather: 4, ground: 3},
+  {id: 'cm23', label: 'CM23', courseId: 10504, season: 1, weather: 1, ground: 1},
+  {id: 'cm24', label: 'CM24', courseId: 10811, season: 1, weather: 1, ground: 1},
 ];
 // A race, or the room a result was run in, on the meeting's course under its conditions.
 const sameMeeting = (r, m) => r.courseId === m.courseId && r.season === m.season
